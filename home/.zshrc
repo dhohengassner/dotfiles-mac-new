@@ -115,3 +115,4 @@ fi
 
 # Added by MTPLX.app - terminal command
 export PATH="$HOME/.mtplx/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
