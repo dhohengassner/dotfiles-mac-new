@@ -42,7 +42,8 @@
     "command": "python3 ~/.claude/statusline.sh"
   },
   "enabledPlugins": {
-    "datadog@claude-plugins-official": true
+    "datadog@claude-plugins-official": true,
+    "deepnote@deepnote": true
   },
   "extraKnownMarketplaces": {
     "cesq-claude-plugins": {
@@ -50,12 +51,18 @@
         "source": "git",
         "url": "git@gitlab.com:redbullmediahouse/platform-automation/cesq-claude-plugins.git"
       }
+    },
+    "deepnote": {
+      "source": {
+        "source": "github",
+        "repo": "deepnote/agent-plugins"
+      }
     }
   },
   "effortLevel": "high",
+  "autoUpdatesChannel": "stable",
   "skipWorkflowUsageWarning": true,
   "theme": "dark",
   "editorMode": "normal",
-  "skipAutoPermissionPrompt": true,
-  "autoUpdatesChannel": "stable"
+  "skipAutoPermissionPrompt": true
 }
